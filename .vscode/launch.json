@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "2026: latest day (all parts)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-2026",
+      "program": "${workspaceFolder}/Challenge2026/bin/Debug/net8.0/Challenge2026.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Challenge2026/bin/Debug/net8.0",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "stopAtEntry": false
+    },
+    {
+      "name": "2026: pick day/problem",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-2026",
+      "program": "${workspaceFolder}/Challenge2026/bin/Debug/net8.0/Challenge2026.dll",
+      "args": ["${input:day}", "${input:problem}"],
+      "cwd": "${workspaceFolder}/Challenge2026/bin/Debug/net8.0",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "stopAtEntry": false
+    }
+  ],
+  "inputs": [
+    { "id": "day", "type": "promptString", "description": "Day number (e.g. 1)", "default": "1" },
+    { "id": "problem", "type": "pickString", "description": "Problem", "options": ["1", "2"], "default": "1" }
+  ]
+}
